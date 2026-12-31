@@ -11,7 +11,7 @@ Single native executable, no runtime, around 12 MB of memory.</p>
   <img src="docs/dock.png" alt="Just Better TaskBar dock">
 </p>
 
-<p align="center">💬 <a href="https://discord.gg/fpPaKMakrS">Join the community on Discord</a></p>
+<p align="center">💬 <a href="https://discord.gg/6EbyyRP4E6">Join the community on Discord</a></p>
 
 ---
 
